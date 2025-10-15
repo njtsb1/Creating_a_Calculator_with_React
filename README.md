@@ -8,4 +8,3 @@ Learning how to create a calculator using React, developing in practice, all the
 [LICENSE](/LICENSE)
 
 See [original repository](https://github.com/digitalinnovationone/trilha-react-desafio01-calculadora).
-# Creating_a_Calculator_with_React
